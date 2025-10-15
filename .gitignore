@@ -1,0 +1,43 @@
+# Node modules (ignore for all subfolders)
+**/node_modules/
+
+# Environment files
+**/.env
+**/.env.local
+**/.env.development
+**/.env.production
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+
+# Build output
+**/dist/
+**/build/
+**/.next/
+**/.nuxt/
+**/out/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cache files
+**/.cache/
+**/.parcel-cache/
+**/.eslintcache
+
+# Coverage
+**/coverage/
+
+# Local runtime files
+*.local
